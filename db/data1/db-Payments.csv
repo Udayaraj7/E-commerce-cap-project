@@ -1,0 +1,6 @@
+ordId,paymentId,paymentType,paymentDate
+O001,1001,UPI,2024-10-01
+O002,1002,Cash,2024-10-03
+O003,1003,CreditCard,2024-10-05
+O004,1004,UPI,2024-10-10
+O005,1005,CreditCard,2024-10-12

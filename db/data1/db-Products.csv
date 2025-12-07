@@ -1,0 +1,6 @@
+prdId,ProductName,Price,storeId
+P001,Notebook,50,S001
+P002,Pencil Box,30,S001
+P003,School Bag,850,S002
+P004,Marker Pen,25,S003
+P005,Steel Bottle,300,S003
